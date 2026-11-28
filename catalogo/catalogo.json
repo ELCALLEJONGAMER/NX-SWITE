@@ -38355,6 +38355,52 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.0.5",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando akira.nro…",
+              "Parametros": {
+                "Url": "https://github.com/chiaki-ng/akira/releases/download/v1.0.5/akira.nro",
+                "ArchivoDestino": "akira.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando akira.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "akira.nro",
+                "DestinoSD": "/switch/akira"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/akira…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/akira"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "1.0.4",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -38953,6 +38999,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.0.5",
+          "Archivos": [
+            {
+              "Ruta": "/switch/akira/akira.nro",
+              "SHA256": "6043d4933f678c5f70c383dd48bbc1ce84fa8232a42ccbd6e11dd8f84f294b9c"
+            }
+          ]
+        },
         {
           "Version": "1.0.4",
           "Archivos": [
