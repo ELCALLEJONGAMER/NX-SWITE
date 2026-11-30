@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-11-30 02:09)
+# Informe de actualización del catálogo (2026-11-30 06:13)
 
 ⚠️ 2 módulo(s) requieren atención · 54 sin cambios.
 
 ## Actualizado (1)
 
-- **ultrahand**: 2.6.1 -> 2.6.2 (estructura validada, firma SHA256 generada)
+- **ultrahand**: 2.6.2 -> 2.6.3 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
