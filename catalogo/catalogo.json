@@ -8901,6 +8901,251 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "2.6.2",
+          "Firmware": "<=23.0.1",
+          "Atmos": ">=1.10.0",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando sdout.zip…",
+              "Parametros": {
+                "Url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.6.2/sdout.zip",
+                "ArchivoDestino": "sdout.zip"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "EXTRAER",
+              "MensajeUI": "Extrayendo sdout.zip…",
+              "Parametros": {
+                "ArchivoZip": "sdout.zip",
+                "CarpetaDestinoTemp": "ultrahand-overlay-2.6.2"
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando archivos a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "ultrahand-overlay-2.6.2",
+                "DestinoSD": "/"
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "LIMPIAR_CACHE",
+              "MensajeUI": "Limpiando caché…",
+              "Parametros": {
+                "ArchivoZip": "sdout.zip"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/contents/420000000007E51A/flags…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/contents/420000000007E51A/flags"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/flags…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/flags"
+                ]
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/payloads…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/payloads"
+                ]
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/wallpapers…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/wallpapers"
+                ]
+              }
+            },
+            {
+              "Paso": 5,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/sounds…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/sounds"
+                ]
+              }
+            },
+            {
+              "Paso": 6,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/lang…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/lang"
+                ]
+              }
+            },
+            {
+              "Paso": 7,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/.sounds…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/.sounds"
+                ]
+              }
+            },
+            {
+              "Paso": 8,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/assets…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/assets"
+                ]
+              }
+            },
+            {
+              "Paso": 9,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand/themes…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand/themes"
+                ]
+              }
+            },
+            {
+              "Paso": 10,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/contents/420000000007E51B…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/contents/420000000007E51B"
+                ]
+              }
+            },
+            {
+              "Paso": 11,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/contents/420000000007E51A…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/contents/420000000007E51A"
+                ]
+              }
+            },
+            {
+              "Paso": 12,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/exefs_patches/audio_mastervolume…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/exefs_patches/audio_mastervolume"
+                ]
+              }
+            },
+            {
+              "Paso": 13,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config/ultrahand…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config/ultrahand"
+                ]
+              }
+            },
+            {
+              "Paso": 14,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/contents…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/contents"
+                ]
+              }
+            },
+            {
+              "Paso": 15,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/exefs_patches…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/exefs_patches"
+                ]
+              }
+            },
+            {
+              "Paso": 16,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/Ultrahand-Reload…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/Ultrahand-Reload"
+                ]
+              }
+            },
+            {
+              "Paso": 17,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/.overlays…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/.overlays"
+                ]
+              }
+            },
+            {
+              "Paso": 18,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /config…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/config"
+                ]
+              }
+            },
+            {
+              "Paso": 19,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere"
+                ]
+              }
+            },
+            {
+              "Paso": 20,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "2.6.1",
           "Firmware": "<=23.0.1",
           "Atmos": ">=1.10.0",
@@ -13547,6 +13792,142 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "2.6.2",
+          "Archivos": [
+            {
+              "Ruta": "/config/ultrahand/flags/NTP_SYNC_PENDING.flag"
+            },
+            {
+              "Ruta": "/config/ultrahand/payloads/ultrahand_updater.bin"
+            },
+            {
+              "Ruta": "/config/ultrahand/wallpapers/atmosphere.rgba"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/move.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/on.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/tick.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/off.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/settings.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/notification.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/enter.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/exit.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/sounds/wall.wav"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/nl.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/ja.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/de.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/ru.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/pl.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/uk.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/zh-cn.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/pt.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/en.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/it.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/fr.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/ko.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/zh-tw.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/lang/es.json"
+            },
+            {
+              "Ruta": "/config/ultrahand/.sounds/default.zip"
+            },
+            {
+              "Ruta": "/config/ultrahand/assets/ppkantorski-1.rgba"
+            },
+            {
+              "Ruta": "/config/ultrahand/assets/ppkantorski-2.rgba"
+            },
+            {
+              "Ruta": "/config/ultrahand/themes/ultra.ini"
+            },
+            {
+              "Ruta": "/config/ultrahand/themes/classic.ini"
+            },
+            {
+              "Ruta": "/config/ultrahand/themes/ultra-blue.ini"
+            },
+            {
+              "Ruta": "/atmosphere/contents/420000000007E51B/exefs.nsp",
+              "SHA256": "143c6c8db7682968a98ff74140f1aa48862008fd75c118554df1424b8d475dd5"
+            },
+            {
+              "Ruta": "/atmosphere/contents/420000000007E51A/exefs.nsp",
+              "SHA256": "611e0954aa4adca96965b53af1ee9473d1b1d1496053b54acb0673bbc9853b23"
+            },
+            {
+              "Ruta": "/atmosphere/contents/420000000007E51A/toolbox.json"
+            },
+            {
+              "Ruta": "/atmosphere/contents/420000000007E51A/flags/boot2.flag",
+              "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "Ruta": "/atmosphere/exefs_patches/audio_mastervolume/3a75b4a62dad189b2c8b30e4dedb4e15ece56850.ips"
+            },
+            {
+              "Ruta": "/atmosphere/exefs_patches/audio_mastervolume/62b74bae7163b0ea9b29ed5a050c09cd8299c14e.ips"
+            },
+            {
+              "Ruta": "/atmosphere/exefs_patches/audio_mastervolume/e163d0b718e32f87430ca8c98fda2e22ba733990.ips"
+            },
+            {
+              "Ruta": "/atmosphere/exefs_patches/audio_mastervolume/d1e98d469d5bd0e878fdb06e7ca517ba411d4682.ips"
+            },
+            {
+              "Ruta": "/switch/Ultrahand-Reload/Ultrahand-Reload.nro",
+              "SHA256": "42efb8d03d760a91054f068aa59cb7d7ded70a6073695d1e454ab57fdc2420b7"
+            },
+            {
+              "Ruta": "/switch/.overlays/ovlmenu.ovl",
+              "SHA256": "cd896294e13c4d1140b5a76d795a6aaff0726f5c05651bd872b9283ec0eb630b"
+            }
+          ]
+        },
         {
           "Version": "2.6.1",
           "Archivos": [

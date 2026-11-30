@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-11-29 12:08)
+# Informe de actualización del catálogo (2026-11-30 02:09)
 
-⚠️ 1 módulo(s) requieren atención · 55 sin cambios.
+⚠️ 2 módulo(s) requieren atención · 54 sin cambios.
 
 ## Actualizado (1)
 
-- **ultrahand**: 2.6.0 -> 2.6.1 (estructura validada, firma SHA256 generada)
+- **ultrahand**: 2.6.1 -> 2.6.2 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -61,4 +61,8 @@ Contenido final en la microSD:
 
 </details>
 
+
+## Manual (1)
+
+- **sysclk**: 2.0.1 -> 2.0.2: el asset 'sys-clk-2.0.1-21fix.zip' tiene 0 equivalentes en la nueva release
 
