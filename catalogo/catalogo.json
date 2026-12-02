@@ -39519,6 +39519,42 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "v4.0.0",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando themezer-nx.nro…",
+              "Parametros": {
+                "Url": "https://github.com/ThemezerNX/Themezer-NX/releases/download/v4.0.0/themezer-nx.nro",
+                "ArchivoDestino": "themezer-nx.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando themezer-nx.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "themezer-nx.nro",
+                "DestinoSD": "/switch"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "3.3.1",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -39628,6 +39664,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "v4.0.0",
+          "Archivos": [
+            {
+              "Ruta": "/switch/themezer-nx.nro",
+              "SHA256": "363ce31940caefc944ac73135f0c1131ee9e56518dc2ff254101888de33316fb"
+            }
+          ]
+        },
         {
           "Version": "2.0.3",
           "Archivos": [
