@@ -43370,6 +43370,52 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.0.31pre2",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando green-nx.nro…",
+              "Parametros": {
+                "Url": "https://github.com/rmrf404/green-nx/releases/download/v1.0.31pre2/green-nx.nro",
+                "ArchivoDestino": "green-nx.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando green-nx.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "green-nx.nro",
+                "DestinoSD": "/switch/green-nx"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/green-nx…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/green-nx"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "1.0.31pre1",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -44107,6 +44153,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.0.31pre2",
+          "Archivos": [
+            {
+              "Ruta": "/switch/green-nx/green-nx.nro",
+              "SHA256": "4694eb3bd4eee239f71ce0df10131fb34a3d96c1048d76dd51512eb8c2a81b39"
+            }
+          ]
+        },
         {
           "Version": "1.0.26",
           "Archivos": [

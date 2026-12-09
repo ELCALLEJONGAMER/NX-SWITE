@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-08 00:14)
+# Informe de actualización del catálogo (2026-12-09 10:07)
 
 ⚠️ 3 módulo(s) requieren atención · 53 sin cambios.
 
 ## Actualizado (1)
 
-- **akira**: 1.0.6 -> 1.0.7 (estructura validada, firma SHA256 generada)
+- **green-nx**: 1.0.31pre1 -> 1.0.31pre2 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,7 +14,7 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/switch/akira/akira.nro
+/switch/green-nx/green-nx.nro
 ```
 
 </details>
