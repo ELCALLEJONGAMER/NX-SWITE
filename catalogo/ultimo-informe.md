@@ -1,21 +1,46 @@
-# Informe de actualización del catálogo (2026-12-11 02:10)
+# Informe de actualización del catálogo (2026-12-11 08:09)
 
 ⚠️ 4 módulo(s) requieren atención · 52 sin cambios.
 
 ## Actualizado (1)
 
-- **sphaira**: 1.1.2 -> 1.1.3 (estructura validada, firma SHA256 generada)
+- **atmosphere_mod**: 1.12.2+ -> 1.12.3+ (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
 Cambios respecto a la versión anterior:
 ```diff
-(misma estructura de archivos)
++ /atmosphere/config_templates/exosphere.ini
++ /atmosphere/config_templates/override_config.ini
++ /atmosphere/config_templates/stratosphere.ini
++ /atmosphere/config_templates/system_settings.ini
++ /atmosphere/hbl.nsp
++ /atmosphere/hbl_html/accessible-urls/accessible-urls.txt
++ /atmosphere/package3
++ /atmosphere/reboot_payload.bin
++ /atmosphere/stratosphere.romfs
++ /fusee.bin
++ /hbmenu.nro
++ /switch/daybreak.nro
++ /switch/haze.nro
++ /switch/reboot_to_payload.nro
 ```
 Contenido final en la microSD:
 ```
-/nx2/switch/sphaira/sphaira.nro
-/switch/sphaira/sphaira.nro
+/atmosphere/config_templates/exosphere.ini
+/atmosphere/config_templates/override_config.ini
+/atmosphere/config_templates/stratosphere.ini
+/atmosphere/config_templates/system_settings.ini
+/atmosphere/hbl.nsp
+/atmosphere/hbl_html/accessible-urls/accessible-urls.txt
+/atmosphere/package3
+/atmosphere/reboot_payload.bin
+/atmosphere/stratosphere.romfs
+/fusee.bin
+/hbmenu.nro
+/switch/daybreak.nro
+/switch/haze.nro
+/switch/reboot_to_payload.nro
 ```
 
 </details>

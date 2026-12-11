@@ -543,6 +543,99 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.12.3+",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando atmosphere-1.12.1-master-61423a4aa+hbl-2.4.5+hbmenu-3.6.1.zip…",
+              "Parametros": {
+                "Url": "https://github.com/borntohonk/Atmosphere/releases/download/1.12.3%2B/atmosphere-1.12.3-master-d695f7142%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
+                "ArchivoDestino": "atmosphere-1.12.3-master-d695f7142+hbl-2.4.5+hbmenu-3.6.1.zip"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "EXTRAER",
+              "MensajeUI": "Extrayendo atmosphere-1.12.1-master-61423a4aa+hbl-2.4.5+hbmenu-3.6.1.zip…",
+              "Parametros": {
+                "ArchivoZip": "atmosphere-1.12.3-master-d695f7142+hbl-2.4.5+hbmenu-3.6.1.zip",
+                "CarpetaDestinoTemp": "atmosphere-+-parches-1.12.3+"
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando archivos a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "atmosphere-+-parches-1.12.3+",
+                "DestinoSD": "/"
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "LIMPIAR_CACHE",
+              "MensajeUI": "Limpiando caché…",
+              "Parametros": {
+                "ArchivoZip": "atmosphere-1.12.3-master-d695f7142+hbl-2.4.5+hbmenu-3.6.1.zip"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/hbl_html/accessible-urls…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/hbl_html/accessible-urls"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/config_templates…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/config_templates"
+                ]
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere/hbl_html…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere/hbl_html"
+                ]
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /atmosphere…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/atmosphere"
+                ]
+              }
+            },
+            {
+              "Paso": 5,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "1.12.2+",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -1145,6 +1238,55 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.12.3+",
+          "Archivos": [
+            {
+              "Ruta": "/atmosphere/hbl.nsp"
+            },
+            {
+              "Ruta": "/atmosphere/config_templates/override_config.ini"
+            },
+            {
+              "Ruta": "/atmosphere/config_templates/stratosphere.ini"
+            },
+            {
+              "Ruta": "/atmosphere/config_templates/system_settings.ini"
+            },
+            {
+              "Ruta": "/atmosphere/config_templates/exosphere.ini"
+            },
+            {
+              "Ruta": "/atmosphere/stratosphere.romfs"
+            },
+            {
+              "Ruta": "/atmosphere/hbl_html/accessible-urls/accessible-urls.txt"
+            },
+            {
+              "Ruta": "/atmosphere/reboot_payload.bin"
+            },
+            {
+              "Ruta": "/atmosphere/package3",
+              "SHA256": "676eecd2985cd85fc412ba3f3d8b65a0137384c2ce70d2085811ff87d5ac01a0"
+            },
+            {
+              "Ruta": "/fusee.bin"
+            },
+            {
+              "Ruta": "/hbmenu.nro",
+              "SHA256": "e4787dde6cdadd365f6f777f3a790f7eb23cf7bdaafb10ab7fc0795fac544c80"
+            },
+            {
+              "Ruta": "/switch/reboot_to_payload.nro"
+            },
+            {
+              "Ruta": "/switch/daybreak.nro"
+            },
+            {
+              "Ruta": "/switch/haze.nro"
+            }
+          ]
+        },
         {
           "Version": "1.12.2+",
           "Archivos": [
