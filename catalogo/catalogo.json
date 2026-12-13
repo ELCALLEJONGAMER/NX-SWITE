@@ -7077,6 +7077,99 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "6.5.6",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando hekate_ctcaer_6.5.4_Nyx_1.9.4.zip…",
+              "Parametros": {
+                "Url": "https://github.com/CTCaer/hekate/releases/download/v6.5.6/hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
+                "ArchivoDestino": "hekate_ctcaer_6.5.6_Nyx_1.9.5.zip"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "EXTRAER",
+              "MensajeUI": "Extrayendo hekate_ctcaer_6.5.4_Nyx_1.9.4.zip…",
+              "Parametros": {
+                "ArchivoZip": "hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
+                "CarpetaDestinoTemp": "hekate-6.5.6"
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando archivos a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "hekate-6.5.6",
+                "DestinoSD": "/"
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "MOVERARCHIVO",
+              "MensajeUI": "Moviendo hekate_ctcaer_6.5.4.bin ? payload.bin…",
+              "Parametros": {
+                "Origen": "hekate_ctcaer_6.5.6.bin",
+                "Destino": "payload.bin",
+                "IgnorarSiNoExiste": true
+              }
+            },
+            {
+              "Paso": 5,
+              "TipoAccion": "LIMPIAR_CACHE",
+              "MensajeUI": "Limpiando caché…",
+              "Parametros": {
+                "ArchivoZip": "hekate_ctcaer_6.5.6_Nyx_1.9.5.zip"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /bootloader/sys/l4t…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/bootloader/sys/l4t"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /bootloader/res…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/bootloader/res"
+                ]
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /bootloader/sys…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/bootloader/sys"
+                ]
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /bootloader…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/bootloader"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "6.5.5",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -8390,6 +8483,61 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "6.5.6",
+          "Archivos": [
+            {
+              "Ruta": "/bootloader/res/icon_payload.bmp"
+            },
+            {
+              "Ruta": "/bootloader/res/icon_switch.bmp"
+            },
+            {
+              "Ruta": "/bootloader/sys/emummc.kipm"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/bpmpfw.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/bpmpfw_b01.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/mtc_tbl_b01.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/sc7entry.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/sc7exit.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/l4t/sc7exit_b01.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/libsys_lp0.bso"
+            },
+            {
+              "Ruta": "/bootloader/sys/libsys_minerva.bso"
+            },
+            {
+              "Ruta": "/bootloader/sys/nyx.bin"
+            },
+            {
+              "Ruta": "/bootloader/sys/res.pak"
+            },
+            {
+              "Ruta": "/bootloader/sys/thk.bin"
+            },
+            {
+              "Ruta": "/bootloader/update.bin",
+              "SHA256": "5d45240b30c4f47863225c09cd1ff234e28f5276ba6e9ce32d60ffd7b10bf0a5"
+            },
+            {
+              "Ruta": "/payload.bin",
+              "SHA256": "5d45240b30c4f47863225c09cd1ff234e28f5276ba6e9ce32d60ffd7b10bf0a5"
+            }
+          ]
+        },
         {
           "Version": "6.5.5",
           "Archivos": [
