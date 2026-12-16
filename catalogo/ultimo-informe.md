@@ -1,20 +1,22 @@
-# Informe de actualización del catálogo (2026-12-14 12:10)
+# Informe de actualización del catálogo (2026-12-16 14:06)
 
 ⚠️ 3 módulo(s) requieren atención · 53 sin cambios.
 
 ## Actualizado (1)
 
-- **akira**: 1.0.8 -> 1.0.9 (estructura validada, firma SHA256 generada)
+- **sphaira**: 1.1.3 -> 1.1.4 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
 Cambios respecto a la versión anterior:
 ```diff
-(misma estructura de archivos)
++ /config/sphaira/plugins/video.plugin
 ```
 Contenido final en la microSD:
 ```
-/switch/akira/akira.nro
+/config/sphaira/plugins/video.plugin
+/nx2/switch/sphaira/sphaira.nro
+/switch/sphaira/sphaira.nro
 ```
 
 </details>
