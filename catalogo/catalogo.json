@@ -29400,6 +29400,69 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.1.5",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando sphaira.zip…",
+              "Parametros": {
+                "Url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.5/sphaira.zip",
+                "ArchivoDestino": "sphaira.zip"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "EXTRAER",
+              "MensajeUI": "Extrayendo sphaira.zip…",
+              "Parametros": {
+                "ArchivoZip": "sphaira.zip",
+                "CarpetaDestinoTemp": "sphaira-1.1.5"
+              }
+            },
+            {
+              "Paso": 3,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando archivos a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "sphaira-1.1.5",
+                "DestinoSD": "/"
+              }
+            },
+            {
+              "Paso": 4,
+              "TipoAccion": "LIMPIAR_CACHE",
+              "MensajeUI": "Limpiando caché…",
+              "Parametros": {
+                "ArchivoZip": "sphaira.zip"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/sphaira…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/sphaira"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "1.1.4",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -29939,6 +30002,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.1.5",
+          "Archivos": [
+            {
+              "Ruta": "/switch/sphaira/sphaira.nro",
+              "SHA256": "0a339ffe9f6aea341a6da674f5206df7f6ce818b7ac77ea75904b17eec16ead8"
+            }
+          ]
+        },
         {
           "Version": "1.1.4",
           "Archivos": [

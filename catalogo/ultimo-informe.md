@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-18 18:06)
+# Informe de actualización del catálogo (2026-12-21 18:06)
 
 ⚠️ 3 módulo(s) requieren atención · 53 sin cambios.
 
 ## Actualizado (1)
 
-- **the-goonies-app**: 3.0.3 -> 3.0.4 (estructura validada, firma SHA256 generada)
+- **sphaira**: 1.1.4 -> 1.1.5 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,7 +14,9 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/switch/TheGooniesInstaller.nro
+/config/sphaira/plugins/video.plugin
+/nx2/switch/sphaira/sphaira.nro
+/switch/sphaira/sphaira.nro
 ```
 
 </details>
