@@ -50002,6 +50002,42 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "3.0.5",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando TheGooniesInstaller.nro…",
+              "Parametros": {
+                "Url": "https://github.com/GoodmanBCN10/The-Goonies-APP/releases/download/v3.0.5/TheGooniesInstaller.nro",
+                "ArchivoDestino": "TheGooniesInstaller.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando TheGooniesInstaller.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "TheGooniesInstaller.nro",
+                "DestinoSD": "/switch"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "3.0.4",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -50435,6 +50471,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "3.0.5",
+          "Archivos": [
+            {
+              "Ruta": "/switch/TheGooniesInstaller.nro",
+              "SHA256": "6e56bc0d7ed79bf9c5276c45ea76979b7060b0e6e09d1ffe83023f77226d13e4"
+            }
+          ]
+        },
         {
           "Version": "3.0.4",
           "Archivos": [
