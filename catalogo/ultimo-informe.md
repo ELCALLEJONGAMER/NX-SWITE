@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-22 16:06)
+# Informe de actualización del catálogo (2026-12-22 22:05)
 
 ⚠️ 3 módulo(s) requieren atención · 53 sin cambios.
 
 ## Actualizado (1)
 
-- **the-goonies-app**: 3.0.4 -> 3.0.5 (estructura validada, firma SHA256 generada)
+- **the-goonies-app**: 3.0.5 -> 3.0.6 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
