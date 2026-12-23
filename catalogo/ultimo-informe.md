@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-22 22:05)
+# Informe de actualización del catálogo (2026-12-23 12:07)
 
 ⚠️ 3 módulo(s) requieren atención · 53 sin cambios.
 
 ## Actualizado (1)
 
-- **the-goonies-app**: 3.0.5 -> 3.0.6 (estructura validada, firma SHA256 generada)
+- **akira**: 1.0.9 -> 1.1.0 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,7 +14,7 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/switch/TheGooniesInstaller.nro
+/switch/akira/akira.nro
 ```
 
 </details>
