@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-25 12:07)
+# Informe de actualización del catálogo (2026-12-27 02:07)
 
 ⚠️ 4 módulo(s) requieren atención · 52 sin cambios.
 
 ## Actualizado (1)
 
-- **akira**: 1.1.0 -> 1.2.0 (estructura validada, firma SHA256 generada)
+- **tsvitch**: 0.3.2 -> 1.0.0 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,7 +14,7 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/switch/akira/akira.nro
+/switch/TsVitch.nro
 ```
 
 </details>
