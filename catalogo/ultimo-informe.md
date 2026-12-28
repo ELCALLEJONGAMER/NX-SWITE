@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-27 22:05)
+# Informe de actualización del catálogo (2026-12-28 18:09)
 
 ⚠️ 4 módulo(s) requieren atención · 52 sin cambios.
 
 ## Actualizado (1)
 
-- **tsvitch**: 1.0.0 -> 1.0.1 (estructura validada, firma SHA256 generada)
+- **tsvitch**: 1.0.1 -> 1.0.2 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 

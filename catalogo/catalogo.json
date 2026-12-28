@@ -30469,6 +30469,31 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.0.2",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando",
+              "Parametros": {
+                "Url": "https://github.com/giovannimirulla/TsVitch/releases/download/v1.0.2/TsVitch.nro",
+                "ArchivoDestino": "TsVitch.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Extrayendo TsVitch 0.3.2",
+              "Parametros": {
+                "OrigenTemp": "TsVitch.nro",
+                "DestinoSD": "/switch"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": []
+        },
+        {
           "Version": "1.0.1",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -30545,6 +30570,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.0.2",
+          "Archivos": [
+            {
+              "Ruta": "/switch/TsVitch.nro",
+              "SHA256": "ab35aaae4da601a8f9f0f536b3d3032b5857c063949e9323323140d3b2ce5f19"
+            }
+          ]
+        },
         {
           "Version": "1.0.1",
           "Archivos": [
