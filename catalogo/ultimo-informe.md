@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-29 16:05)
+# Informe de actualización del catálogo (2026-12-30 00:12)
 
 ⚠️ 4 módulo(s) requieren atención · 52 sin cambios.
 
 ## Actualizado (1)
 
-- **sphaira**: 1.1.6 -> 1.1.7 (estructura validada, firma SHA256 generada)
+- **spotify-switch-remote**: 0.1.3 -> 1.0.0 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,9 +14,7 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/config/sphaira/plugins/video.plugin
-/nx2/switch/sphaira/sphaira.nro
-/switch/sphaira/sphaira.nro
+/switch/spotify-switch/spotify-switch.nro
 ```
 
 </details>

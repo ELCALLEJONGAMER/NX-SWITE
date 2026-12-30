@@ -49386,6 +49386,52 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "1.0.0",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando spotify-switch.nro…",
+              "Parametros": {
+                "Url": "https://github.com/davidabejon/spotify-switch-remote/releases/download/v1.0.0/spotify-switch.nro",
+                "ArchivoDestino": "spotify-switch.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando spotify-switch.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "spotify-switch.nro",
+                "DestinoSD": "/switch/spotify-switch"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch/spotify-switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch/spotify-switch"
+                ]
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "0.1.3",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -49571,6 +49617,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "1.0.0",
+          "Archivos": [
+            {
+              "Ruta": "/switch/spotify-switch/spotify-switch.nro",
+              "SHA256": "fdfe3b6b714a2d048a0a21c57c8580b8cd0f21c5d318402fba5a2849d2fe6d2a"
+            }
+          ]
+        },
         {
           "Version": "0.1.0",
           "Archivos": [
