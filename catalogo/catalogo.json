@@ -42077,6 +42077,42 @@
       "IncompatibleCon": [],
       "Versiones": [
         {
+          "Version": "0.1.0",
+          "SoloDeteccion": false,
+          "PipelineInstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "DESCARGAR",
+              "MensajeUI": "Descargando switch_newpipe.nro…",
+              "Parametros": {
+                "Url": "https://github.com/mirusu400/switch-newpipe/releases/download/v0.1.0/switch_newpipe.nro",
+                "ArchivoDestino": "switch_newpipe.nro"
+              }
+            },
+            {
+              "Paso": 2,
+              "TipoAccion": "COPIARSD",
+              "MensajeUI": "Copiando switch_newpipe.nro a la microSD…",
+              "Parametros": {
+                "OrigenTemp": "switch_newpipe.nro",
+                "DestinoSD": "/switch"
+              }
+            }
+          ],
+          "PipelineDesinstalacion": [
+            {
+              "Paso": 1,
+              "TipoAccion": "BORRARCARPETASVACIAS",
+              "MensajeUI": "Limpiando /switch…",
+              "Parametros": {
+                "CarpetasSD": [
+                  "/switch"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "Version": "0.0.5",
           "SoloDeteccion": false,
           "PipelineInstalacion": [
@@ -42186,6 +42222,15 @@
         }
       ],
       "FirmasDeteccion": [
+        {
+          "Version": "0.1.0",
+          "Archivos": [
+            {
+              "Ruta": "/switch/switch_newpipe.nro",
+              "SHA256": "ab9e33215a2d55acdc77bd2d975ee4925b0291b65b9ff970b98752f0e4b49e3e"
+            }
+          ]
+        },
         {
           "Version": "0.0.3",
           "Archivos": [
