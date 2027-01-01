@@ -1,10 +1,10 @@
-# Informe de actualización del catálogo (2026-12-31 06:09)
+# Informe de actualización del catálogo (2027-01-01 02:07)
 
 ⚠️ 4 módulo(s) requieren atención · 52 sin cambios.
 
 ## Actualizado (1)
 
-- **switch-newpipe**: 0.0.5 -> 0.1.0 (estructura validada, firma SHA256 generada)
+- **sphaira**: 1.1.7 -> 1.1.8 (estructura validada, firma SHA256 generada)
 
 <details><summary>Estructura en la microSD</summary>
 
@@ -14,7 +14,9 @@ Cambios respecto a la versión anterior:
 ```
 Contenido final en la microSD:
 ```
-/switch/switch_newpipe.nro
+/config/sphaira/plugins/video.plugin
+/nx2/switch/sphaira/sphaira.nro
+/switch/sphaira/sphaira.nro
 ```
 
 </details>
